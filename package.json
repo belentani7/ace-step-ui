@@ -7,7 +7,7 @@
     "dev": "vite --configLoader runner",
     "build": "vite build --configLoader runner",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/frontend-basics.test.mjs",
+    "test": "node --test tests/frontend-basics.test.mjs tests/ci-contract.test.mjs",
     "export": "node scripts/export.js",
     "preview": "vite preview --configLoader runner",
     "start": "cd server && npx tsx src/index.ts & npm run dev"
